@@ -13,13 +13,20 @@
       "source": "gamespot.com",
       "published": "2026-11-24",
       "rumor": true
+    },
+    {
+      "title": "GTA 6 gets first PC tease, as online mode set for 2027 launch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUVNIZmRYQkx3NThuSzA1cXp2RDVBeGMyNXllSUJwRlZnVDdDSVNwdENJOEgyWXdpaVQ5NGJKR1FZRGphMWlVVFllWGxBSEgyWGY1SzJLekptdUVYVmlMUkNnRUxyZ2pGRDBCQ1lwdEYwWkZxbzZmbzl1R1lnUjlvZlFSUEFVSkVZMXBtTElzV3E?oc=5",
+      "source": "gamingbible.com",
+      "published": "2026-09-18",
+      "rumor": false
     }
   ],
-  "checked_at": "2026-11-28T15:38:24+00:00",
+  "checked_at": "2026-11-29T15:39:29+00:00",
   "changed_at": "2026-11-28T15:38:24+00:00",
   "steam": "no page",
-  "articles_scanned": 1301,
-  "articles_about_gta6": 521,
+  "articles_scanned": 1256,
+  "articles_about_gta6": 505,
   "feeds_ok": 15,
   "feeds_total": 15
 }
