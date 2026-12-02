@@ -1,53 +1,25 @@
 {
   "status": "date_rumored",
-  "headline": "PC release: Q1 2027 (rumored)",
+  "headline": "PC release: June 2027 (rumored)",
   "detail": "Rumored only. Not confirmed by Rockstar or several trusted sites.",
   "date": null,
-  "date_text": "Q1 2027",
-  "date_kind": "quarter",
+  "date_text": "June 2027",
+  "date_kind": "month",
   "confidence": "rumored",
   "sources": [
     {
-      "title": "GTA 6's PC release date is set for \"Q1 2027\", per a new report",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM19LUlFPSmM4WllxY29qZ1Z3b2drcVJxQXNWYllLcEtVVmdwSlowVEo1Z3hFNUdWMWNTMlMtQWc5U3BmNUp2SUVkMWo2WVFfeXNsX1cwWUtra3FPR19oajZVQ3NfZFJuSTlMOE5PNmloczUwOGxUYnRneGtmSDExV25NbTNKVnVVNkFXQQ?oc=5",
-      "source": "eurogamer.net",
-      "published": "2026-10-13",
+      "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+      "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+      "source": "pcgamer.com",
+      "published": "2026-11-30",
       "rumor": false
-    },
-    {
-      "title": "Rumor: Grand Theft Auto VI coming to PC in Q1 2027",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkZlS3RJdHJoemxvMWFOSEtIZzRiTEdELU12dnBDV0NxdXd0QUhjWTJVTXZZRWs3UWNyRmctU1ItdlJtS3BMM2I1SlJCUVg2TTVHUEVBb29VTFpaSGpyenMxRTRsV2NxR2JZYVNDSHdud2tyd0pSZzA5ZWg0OHRneWNHVmQzUTFj?oc=5",
-      "source": "gematsu.com",
-      "published": "2026-10-13",
-      "rumor": true
-    },
-    {
-      "title": "GTA 6 Reportedly Coming to PC in Q1 2027",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb05QOWh4SngxbF96VDNfbWt0dDhDVGllWHZwYmNiZHQyUEdrbnd0UUVBcnI3emx4ajBtcHItVlBhM2ZsN0dfSjZCeGFnTTVsRHptY1VBaXFOUEJsZUtLLUs4WXh1Q3JCS2Q2R1JVaDNtdThwQ3pNSGs2RF9lb3kyStIBhgFBVV95cUxQRWdDR19GS2MyOEdDclBmWGNZVTN0QWtlay1fWm1DeWZBbmM2YjlsdnhvOEdicktmd1Z6eWlTVG8yTmI1U0w5dW5NM0N0UDFMd1VRTThUei1Wd0xxbTRMcVA1d2N6MUJVMWN1Nkw1cEQ3N19EcUZmNlh1TTdTc01GVnQxOXFLQQ?oc=5",
-      "source": "techpowerup.com",
-      "published": "2026-10-13",
-      "rumor": true
-    },
-    {
-      "title": "GTA 6's PC Release Is Reportedly Q1 2027 - IGN Daily FIx",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG9Zejd5b0FvS1d1dGEzcjhPc1FYeGRaVndSbjRNcDdwUGlDOWprT1JDZzZ4SHJfcGgwVXJxV2Y0bk5mMnBwQ1FDRkk2RkpBTlhmbFoydjdCbkV0aWxVNTdUNFkyckF3bzJnb3FRU1JnVHBsVk5mSkFWakRKZ01hUjR0N1BISTEwYXg3NWFoYWlUUkoyODhlQk56TmxZQkJORk9NaWN3?oc=5",
-      "source": "nordic.ign.com",
-      "published": "2026-10-13",
-      "rumor": true
-    },
-    {
-      "title": "GTA 6 Reportedly Set for PC Q1 2027",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0J3VEt6eGVxRFNGeWEtaHFLS1lsZEcyVmQ2am4yRXdsbGZwTXFjOTBld3pSNGx6dHdzZlFvVmlDUHIta1RWVmQyY3NKa040TDNDakV1T24zR3JIZTQxRXdhRjE0d0prOWhwd1lrUUNXSVNKd2NNd2IwNXo0UE13UjBKZi1wWjdEeVBJWlFB?oc=5",
-      "source": "nordic.ign.com",
-      "published": "2026-10-13",
-      "rumor": true
     }
   ],
-  "checked_at": "2026-11-30T19:25:43+00:00",
-  "changed_at": "2026-11-30T19:25:43+00:00",
+  "checked_at": "2026-12-02T02:51:29+00:00",
+  "changed_at": "2026-12-02T02:51:29+00:00",
   "steam": "no page",
-  "articles_scanned": 1257,
-  "articles_about_gta6": 507,
+  "articles_scanned": 1292,
+  "articles_about_gta6": 481,
   "feeds_ok": 15,
   "feeds_total": 15
 }
