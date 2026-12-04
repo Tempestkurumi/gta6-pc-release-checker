@@ -1,25 +1,46 @@
 {
   "status": "date_rumored",
-  "headline": "PC release: 2026 (rumored)",
+  "headline": "PC release: Early 2027 (rumored)",
   "detail": "Rumored only. Not confirmed by Rockstar or several trusted sites.",
   "date": null,
-  "date_text": "2026",
-  "date_kind": "year",
+  "date_text": "Early 2027",
+  "date_kind": "season",
   "confidence": "rumored",
   "sources": [
     {
-      "title": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
-      "source": "pcgamer.com",
-      "published": "2026-12-03",
+      "title": "Report indicates 'GTA 6' launching on PC in early 2027",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYlh0b1NJOTZuQlk3NHhucnNibnpnLVo2MzJvZGZBRG5Id0xaSDlxTDVHdldYVWl1X2JWMmJmZnlLaTRrWjdMTTJvdnJVMkFuUnNrbEZ5b29laUtsM2IxczllNFdtNHVZa1M3UDAtVjJ3WkVTZzlSU2J1aG1GSGVQYU5PUVM?oc=5",
+      "source": "mashable.com",
+      "published": "2026-10-13",
+      "rumor": false
+    },
+    {
+      "title": "GTA 6 PC Release Reportedly Planned for Early 2027",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wM3Zpc2NCRVBNaWdqQTlIdFhmTDF0Q2VLZzRmZlBaMlJWR3o4ajMtTFNnUW1iR1FuVTFpZ0U0NHp0eFUxT0VKd1RTc3pkQnB2SFc0cEJlZU9tMlZqRno2amFiT21QLXQtVFd1VmRMRnlERFpFdnc?oc=5",
+      "source": "vice.com",
+      "published": "2026-10-13",
+      "rumor": true
+    },
+    {
+      "title": "PCGs, Rejoice: GTA 6 PC Port Could See Release in Early 2027, Report Says",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWi1nbk1mMmREVVBVTGY5UFBwNG5ISzdlMEZsa0VtbWNENmhPVWg0RUJhb1JpYU5qRmJHNXBwaFlQQWJjOU5LcHZ3NWliQTNDWXA1RFN2RUc1SE1CQndINEVGaWkwVlRwNVRBbm9kOGFlLXVGdEJCS0tWRUJRelZoTTBCWG1YZw?oc=5",
+      "source": "cnet.com",
+      "published": "2026-10-13",
+      "rumor": true
+    },
+    {
+      "title": "GTA VI PC version reportedly targeting early 2027 launch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQU3N5aXd0RVFaWlNDWFgyckZXcHVqMFVEaWpISUh6VDloT3JfcXhyOHhjTUp2cm9RemU4VG5UbnlQTkhDOHM5Z0x2WHNWYXBtd3JMb1UwVjg5Y0llaW9odnRJOUpic2s?oc=5",
+      "source": "bandwidthblog.co.za",
+      "published": "2026-10-16",
       "rumor": true
     }
   ],
-  "checked_at": "2026-12-03T07:39:50+00:00",
-  "changed_at": "2026-12-03T07:39:50+00:00",
+  "checked_at": "2026-12-04T14:58:10+00:00",
+  "changed_at": "2026-12-04T14:58:10+00:00",
   "steam": "no page",
-  "articles_scanned": 1259,
-  "articles_about_gta6": 512,
+  "articles_scanned": 1262,
+  "articles_about_gta6": 435,
   "feeds_ok": 15,
   "feeds_total": 15
 }
