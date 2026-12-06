@@ -13,13 +13,20 @@
       "source": "ign.com",
       "published": "2026-12-04",
       "rumor": true
+    },
+    {
+      "title": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2tHY0xXLWtNd195VHA1OVV2cGI5TkZaNGFBdG1HdlRVQ0czenRPRDk3ZWl1ZFRNWGRqdTdfa1dacHZxNlJBY3dGTEE3TVNqSVM1a1FZU2NLMm40X1hZa18wQmtQQVg0aXJMa093anhlbmowSTZRZV9nd1I1VTY1X0FlX0VtOXNJMVV4NzY2bVotLWNtVU1UOW55YzdyeGxOMjM4?oc=5",
+      "source": "pcmag.com",
+      "published": "2026-12-04",
+      "rumor": true
     }
   ],
-  "checked_at": "2026-12-05T15:43:56+00:00",
+  "checked_at": "2026-12-06T15:45:36+00:00",
   "changed_at": "2026-12-05T15:43:56+00:00",
   "steam": "no page",
-  "articles_scanned": 1320,
-  "articles_about_gta6": 443,
+  "articles_scanned": 1313,
+  "articles_about_gta6": 445,
   "feeds_ok": 15,
   "feeds_total": 15
 }
