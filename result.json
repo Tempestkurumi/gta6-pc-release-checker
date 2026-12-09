@@ -1,25 +1,39 @@
 {
   "status": "date_rumored",
-  "headline": "PC release: 2027 (rumored)",
+  "headline": "PC release: Q1 2027 (rumored)",
   "detail": "Rumored only. Not confirmed by Rockstar or several trusted sites.",
   "date": null,
-  "date_text": "2027",
-  "date_kind": "year",
+  "date_text": "Q1 2027",
+  "date_kind": "quarter",
   "confidence": "rumored",
   "sources": [
     {
-      "title": "The GTA 6 PC Release Date Is Still a Mystery, but Evidence Suggests a 2027 Launch",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYnllNVU0Rlg5WmM1eFJKeWVoaHMyVDUwbnpCcWVTY19wZjU2bUNaVWpQU0FPeHdhYzk4d0IxNDQxSTZIWGRaTFlyTHkwZ3AtZ204RGR2RnZfZGJnbW93?oc=5",
-      "source": "ign.com",
-      "published": "2026-12-04",
+      "title": "GTA 6 Reportedly Coming to PC in Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb05QOWh4SngxbF96VDNfbWt0dDhDVGllWHZwYmNiZHQyUEdrbnd0UUVBcnI3emx4ajBtcHItVlBhM2ZsN0dfSjZCeGFnTTVsRHptY1VBaXFOUEJsZUtLLUs4WXh1Q3JCS2Q2R1JVaDNtdThwQ3pNSGs2RF9lb3kyStIBhgFBVV95cUxQRWdDR19GS2MyOEdDclBmWGNZVTN0QWtlay1fWm1DeWZBbmM2YjlsdnhvOEdicktmd1Z6eWlTVG8yTmI1U0w5dW5NM0N0UDFMd1VRTThUei1Wd0xxbTRMcVA1d2N6MUJVMWN1Nkw1cEQ3N19EcUZmNlh1TTdTc01GVnQxOXFLQQ?oc=5",
+      "source": "techpowerup.com",
+      "published": "2026-10-13",
       "rumor": true
+    },
+    {
+      "title": "GTA 6 Reportedly Set for PC Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0J3VEt6eGVxRFNGeWEtaHFLS1lsZEcyVmQ2am4yRXdsbGZwTXFjOTBld3pSNGx6dHdzZlFvVmlDUHIta1RWVmQyY3NKa040TDNDakV1T24zR3JIZTQxRXdhRjE0d0prOWhwd1lrUUNXSVNKd2NNd2IwNXo0UE13UjBKZi1wWjdEeVBJWlFB?oc=5",
+      "source": "nordic.ign.com",
+      "published": "2026-10-13",
+      "rumor": true
+    },
+    {
+      "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlpNLWlBeENLOUVMMkx4NlplaUpkMlE5YXMzcXpCRGdES1JTUlV6ckhzLVJONlg4MTNuWDBQUW5YUHBUcUdkTVpobkxNaVVuZEs5elBDNi02ZDBpbkFaZmNMZkl4WFlaZkVJRnlhRzYtU29DUUtNbHBaZGViMUtwek1MbWIwSml0cjJYOTduU3lEb2tjZTEwc3l1Z0J3cUhhQTM0TjBDY190bFVL?oc=5",
+      "source": "gamesbeat.com",
+      "published": "2026-12-09",
+      "rumor": false
     }
   ],
-  "checked_at": "2026-12-08T18:40:38+00:00",
-  "changed_at": "2026-12-05T15:43:56+00:00",
+  "checked_at": "2026-12-09T21:14:35+00:00",
+  "changed_at": "2026-12-09T21:14:35+00:00",
   "steam": "no page",
-  "articles_scanned": 1302,
-  "articles_about_gta6": 447,
+  "articles_scanned": 1322,
+  "articles_about_gta6": 446,
   "feeds_ok": 15,
   "feeds_total": 15
 }
