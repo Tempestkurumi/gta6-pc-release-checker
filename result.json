@@ -8,13 +8,6 @@
   "confidence": "rumored",
   "sources": [
     {
-      "title": "GTA 6 Reportedly Coming to PC in Q1 2027",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb05QOWh4SngxbF96VDNfbWt0dDhDVGllWHZwYmNiZHQyUEdrbnd0UUVBcnI3emx4ajBtcHItVlBhM2ZsN0dfSjZCeGFnTTVsRHptY1VBaXFOUEJsZUtLLUs4WXh1Q3JCS2Q2R1JVaDNtdThwQ3pNSGs2RF9lb3kyStIBhgFBVV95cUxQRWdDR19GS2MyOEdDclBmWGNZVTN0QWtlay1fWm1DeWZBbmM2YjlsdnhvOEdicktmd1Z6eWlTVG8yTmI1U0w5dW5NM0N0UDFMd1VRTThUei1Wd0xxbTRMcVA1d2N6MUJVMWN1Nkw1cEQ3N19EcUZmNlh1TTdTc01GVnQxOXFLQQ?oc=5",
-      "source": "techpowerup.com",
-      "published": "2026-10-13",
-      "rumor": true
-    },
-    {
       "title": "GTA 6 Reportedly Set for PC Q1 2027",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0J3VEt6eGVxRFNGeWEtaHFLS1lsZEcyVmQ2am4yRXdsbGZwTXFjOTBld3pSNGx6dHdzZlFvVmlDUHIta1RWVmQyY3NKa040TDNDakV1T24zR3JIZTQxRXdhRjE0d0prOWhwd1lrUUNXSVNKd2NNd2IwNXo0UE13UjBKZi1wWjdEeVBJWlFB?oc=5",
       "source": "nordic.ign.com",
@@ -27,13 +20,20 @@
       "source": "gamesbeat.com",
       "published": "2026-12-09",
       "rumor": false
+    },
+    {
+      "title": "Grand Theft Auto VI PC Release Reportedly Set for Q1 2027 — Four Sources Say It Could Arrive Just Months After Consoles",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFVGF4Ui0tQVAxLXFiYWJDeHlmMW90dy01UUVSREtFZzRBWTZJenAzWTRvb0p5YzhZdS1uTkxCdEhVSlktc2xsNFNtM21Tbkdo?oc=5",
+      "source": "toy-people.com",
+      "published": "2026-12-09",
+      "rumor": true
     }
   ],
-  "checked_at": "2026-12-09T21:14:35+00:00",
+  "checked_at": "2026-12-10T22:58:06+00:00",
   "changed_at": "2026-12-09T21:14:35+00:00",
   "steam": "no page",
-  "articles_scanned": 1322,
-  "articles_about_gta6": 446,
+  "articles_scanned": 1333,
+  "articles_about_gta6": 415,
   "feeds_ok": 15,
   "feeds_total": 15
 }
