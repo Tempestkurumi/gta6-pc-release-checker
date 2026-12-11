@@ -1,39 +1,32 @@
 {
   "status": "date_rumored",
-  "headline": "PC release: Q1 2027 (rumored)",
+  "headline": "PC release: 2027 (rumored)",
   "detail": "Rumored only. Not confirmed by Rockstar or several trusted sites.",
   "date": null,
-  "date_text": "Q1 2027",
-  "date_kind": "quarter",
+  "date_text": "2027",
+  "date_kind": "year",
   "confidence": "rumored",
   "sources": [
     {
-      "title": "GTA 6 Reportedly Set for PC Q1 2027",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0J3VEt6eGVxRFNGeWEtaHFLS1lsZEcyVmQ2am4yRXdsbGZwTXFjOTBld3pSNGx6dHdzZlFvVmlDUHIta1RWVmQyY3NKa040TDNDakV1T24zR3JIZTQxRXdhRjE0d0prOWhwd1lrUUNXSVNKd2NNd2IwNXo0UE13UjBKZi1wWjdEeVBJWlFB?oc=5",
-      "source": "nordic.ign.com",
-      "published": "2026-10-13",
+      "title": "The GTA 6 PC Release Date Is Still a Mystery, but Evidence Suggests a 2027 Launch",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYnllNVU0Rlg5WmM1eFJKeWVoaHMyVDUwbnpCcWVTY19wZjU2bUNaVWpQU0FPeHdhYzk4d0IxNDQxSTZIWGRaTFlyTHkwZ3AtZ204RGR2RnZfZGJnbW93?oc=5",
+      "source": "ign.com",
+      "published": "2026-12-04",
       "rumor": true
     },
     {
-      "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlpNLWlBeENLOUVMMkx4NlplaUpkMlE5YXMzcXpCRGdES1JTUlV6ckhzLVJONlg4MTNuWDBQUW5YUHBUcUdkTVpobkxNaVVuZEs5elBDNi02ZDBpbkFaZmNMZkl4WFlaZkVJRnlhRzYtU29DUUtNbHBaZGViMUtwek1MbWIwSml0cjJYOTduU3lEb2tjZTEwc3l1Z0J3cUhhQTM0TjBDY190bFVL?oc=5",
-      "source": "gamesbeat.com",
-      "published": "2026-12-09",
+      "title": "Rockstar Targets AI GTA 6 Clones Ahead of 2027 PC Release",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nQ0lkbnBKbFdfdkpfWGdYXzBBSnF6QWlrQno5Ri1ISFRJZl9DTVpaMUNzNmplMzBjaEdFWjdIRDYzRGtzc281VmhKTEZndnVHWFp6SlJfOGpuNXAyMWhPZzBkY20?oc=5",
+      "source": "limapagi.id",
+      "published": "2026-12-11",
       "rumor": false
-    },
-    {
-      "title": "Grand Theft Auto VI PC Release Reportedly Set for Q1 2027 — Four Sources Say It Could Arrive Just Months After Consoles",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFVGF4Ui0tQVAxLXFiYWJDeHlmMW90dy01UUVSREtFZzRBWTZJenAzWTRvb0p5YzhZdS1uTkxCdEhVSlktc2xsNFNtM21Tbkdo?oc=5",
-      "source": "toy-people.com",
-      "published": "2026-12-09",
-      "rumor": true
     }
   ],
-  "checked_at": "2026-12-10T22:58:06+00:00",
-  "changed_at": "2026-12-09T21:14:35+00:00",
+  "checked_at": "2026-12-11T23:40:15+00:00",
+  "changed_at": "2026-12-11T23:40:15+00:00",
   "steam": "no page",
-  "articles_scanned": 1333,
-  "articles_about_gta6": 415,
+  "articles_scanned": 1338,
+  "articles_about_gta6": 385,
   "feeds_ok": 15,
   "feeds_total": 15
 }
