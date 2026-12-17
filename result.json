@@ -1,32 +1,25 @@
 {
   "status": "date_rumored",
-  "headline": "PC release: March 6, 2027 (rumored)",
+  "headline": "PC release: March 2027 (rumored)",
   "detail": "Rumored only. Not confirmed by Rockstar or several trusted sites.",
-  "date": "2027-03-06",
-  "date_text": "March 6, 2027",
-  "date_kind": "exact",
+  "date": null,
+  "date_text": "March 2027",
+  "date_kind": "month",
   "confidence": "rumored",
   "sources": [
     {
-      "title": "GTA 6 March 2027 release: Vice City Dreamin’ music album confirmed. Here's what we know about PC version a",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbk0td19UaXR4OGR1VTdaMEp5dW80RHZNLVpBWGxiaF9jQS1RVzVjNlhyNllOS3VkOWNQQXNZMURXclppS3UyUHVCRjFHd2ZBQWtrbWZia1BmN05BMDZXSlY4d2VSWkM0d3J3NXV1S0NTYWJGbllDX0dOcjZWSGVsbDBaaVlqckhZaGNwN04yY3c0VmY3SWItYVJnVVJBWDF3WUI5bTI5OFhxeEFfakdFN1k2Ym55LWU1RHNwbnBPbDhkdTB3c2pJem45Z0xyeUdkWnhtV09CazRNelFLZXVWRWE4U0M5MHk5U0RXLWNFbkVvSGRlTFpyM3kxVUhGMmRHdDcwM2RadmRjNm5mTkxIbjVpNnhNRDTSAZwCQVVfeXFMT3BYOGZiSGVVZ0RicWhBZ0FEMThsOWpQQmliUk10RXRuMmpEeWU5WmUya0k4Z29BNVlWUk5USUdwN3VmX012alQtRDlpdVlMQ25rQXZDWVkxcUprQmFaYWhpbDluWEU3VlpfNzV5UjZ5TW5uQlkta0hPY2ZySGRUcXBad2hLOXJqSjBxdVpnVjg2ZGo0ME02aXVyU1lCUXh6Nm1QODBxeFRGQTVOc1NOaDJaZzg3ckY1UHBPSDloQWNLVHhSUTRLcGZ5UVpaT0dqNlA3ZzdvWGdaQmNEc2ZHcXM5VkplNUc1cUFwYkNqYVNDWlBMaXhCR09ZTmRCVzRtU19GbHhWRTQ4NTFuWldEdFFiSHRCUmdiYTh2akI?oc=5",
-      "source": "m.economictimes.com",
+      "title": "Marathon is getting a free 'Starter Edition' in early 2027",
+      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+      "source": "pcgamer.com",
       "published": "2026-12-16",
-      "rumor": false
-    },
-    {
-      "title": "GTA 6 March 2027 Release: It's a Vice City Soundtrack Album, Not the PC Version",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXJqQ1JxckNZVGpZWVJ0Ykg0NjdHdU1VOElhelRtS2xjZW9FMGtKWEhyQ1p4SGg5Nm5NVnFiRXJBZWcxWjFXOU9uRHNwakFzNDhhOURKMlZFYkgwcFBDaF9zbHp3RkI5MVZnLXBWaHFJZWZkeVp0MXFwV2lsVkVLSzIzQlFncTBpaGpmOHludWdzeDlfTVR0c2lMNVMtMW40WXZSWEVoOFpxOE43ckxZVG9jZC1qdGpzdzFQYw?oc=5",
-      "source": "aroundprague.cz",
-      "published": "2026-12-15",
       "rumor": false
     }
   ],
-  "checked_at": "2026-12-16T17:21:26+00:00",
-  "changed_at": "2026-12-16T17:21:26+00:00",
+  "checked_at": "2026-12-17T13:19:25+00:00",
+  "changed_at": "2026-12-17T13:19:25+00:00",
   "steam": "no page",
-  "articles_scanned": 1309,
-  "articles_about_gta6": 388,
+  "articles_scanned": 1300,
+  "articles_about_gta6": 386,
   "feeds_ok": 15,
   "feeds_total": 15
 }
