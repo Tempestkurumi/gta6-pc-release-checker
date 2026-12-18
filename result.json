@@ -1,25 +1,39 @@
 {
   "status": "date_rumored",
-  "headline": "PC release: March 2027 (rumored)",
+  "headline": "PC release: Q1 2027 (rumored)",
   "detail": "Rumored only. Not confirmed by Rockstar or several trusted sites.",
   "date": null,
-  "date_text": "March 2027",
-  "date_kind": "month",
+  "date_text": "Q1 2027",
+  "date_kind": "quarter",
   "confidence": "rumored",
   "sources": [
     {
-      "title": "Marathon is getting a free 'Starter Edition' in early 2027",
-      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-      "source": "pcgamer.com",
-      "published": "2026-12-16",
-      "rumor": false
+      "title": "GTA 6 Reportedly Coming to PC in Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb05QOWh4SngxbF96VDNfbWt0dDhDVGllWHZwYmNiZHQyUEdrbnd0UUVBcnI3emx4ajBtcHItVlBhM2ZsN0dfSjZCeGFnTTVsRHptY1VBaXFOUEJsZUtLLUs4WXh1Q3JCS2Q2R1JVaDNtdThwQ3pNSGs2RF9lb3kyStIBhgFBVV95cUxQRWdDR19GS2MyOEdDclBmWGNZVTN0QWtlay1fWm1DeWZBbmM2YjlsdnhvOEdicktmd1Z6eWlTVG8yTmI1U0w5dW5NM0N0UDFMd1VRTThUei1Wd0xxbTRMcVA1d2N6MUJVMWN1Nkw1cEQ3N19EcUZmNlh1TTdTc01GVnQxOXFLQQ?oc=5",
+      "source": "techpowerup.com",
+      "published": "2026-10-13",
+      "rumor": true
+    },
+    {
+      "title": "GTA 6 Reportedly Set for PC Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0J3VEt6eGVxRFNGeWEtaHFLS1lsZEcyVmQ2am4yRXdsbGZwTXFjOTBld3pSNGx6dHdzZlFvVmlDUHIta1RWVmQyY3NKa040TDNDakV1T24zR3JIZTQxRXdhRjE0d0prOWhwd1lrUUNXSVNKd2NNd2IwNXo0UE13UjBKZi1wWjdEeVBJWlFB?oc=5",
+      "source": "nordic.ign.com",
+      "published": "2026-10-13",
+      "rumor": true
+    },
+    {
+      "title": "DualSense PC marketing rumored to launch with GTA 6 port release in Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEMyaEtlQXI3QUNIc01pZW1tU2JpTVEyZWZGWEFnZUIzRjBYTUtTdVdVTEtnM0dfS3E3Wl9HaGxHd3l1dFhzV3lPZWRla2xfdWtCRHZDQXV3MnRVMlY5dnVWZWNMZGdmUXIwMlpZaGlvWUFHeGpDVFhrNFpQWU02eFRVZGszZU11Y183bEdDX244blNwYlpkbW5FTE5ZNlJSRTA2OWRJSElNdWhEZDRwQVljUEZxajRWemJ4dw?oc=5",
+      "source": "notebookcheck.net",
+      "published": "2026-12-18",
+      "rumor": true
     }
   ],
-  "checked_at": "2026-12-17T13:19:25+00:00",
-  "changed_at": "2026-12-17T13:19:25+00:00",
+  "checked_at": "2026-12-18T12:55:53+00:00",
+  "changed_at": "2026-12-18T12:55:53+00:00",
   "steam": "no page",
-  "articles_scanned": 1300,
-  "articles_about_gta6": 386,
+  "articles_scanned": 1301,
+  "articles_about_gta6": 396,
   "feeds_ok": 15,
   "feeds_total": 15
 }
