@@ -1,32 +1,32 @@
 {
   "status": "date_rumored",
-  "headline": "PC release: 2027 (rumored)",
+  "headline": "PC release: 2026 (rumored)",
   "detail": "Rumored only. Not confirmed by Rockstar or several trusted sites.",
   "date": null,
-  "date_text": "2027",
+  "date_text": "2026",
   "date_kind": "year",
   "confidence": "rumored",
   "sources": [
     {
-      "title": "The GTA 6 PC Release Date Is Still a Mystery, but Evidence Suggests a 2027 Launch",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYnllNVU0Rlg5WmM1eFJKeWVoaHMyVDUwbnpCcWVTY19wZjU2bUNaVWpQU0FPeHdhYzk4d0IxNDQxSTZIWGRaTFlyTHkwZ3AtZ204RGR2RnZfZGJnbW93?oc=5",
-      "source": "ign.com",
-      "published": "2026-12-04",
+      "title": "Steam Players Spent Most of 2026 Playing Games From Years Ago",
+      "url": "https://www.techpowerup.com/355992/steam-players-spent-most-of-2026-playing-games-from-years-ago",
+      "source": "techpowerup.com",
+      "published": "2026-12-20",
       "rumor": true
     },
     {
-      "title": "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjN3MlZ1Mkx6R3VoRWlCb0Zma2c1N2RHYnRiTkFVc3l1eHFMN0JhUUpDQWh2WkFobkVfUlVMY2c4OW15NHVNQUpJd3RvQUNOREt4bUNTd3VhOGlaelpQMVRMV2paZ3U5QUZrZHBBUWRpWld2UlIwWU1MT3ljcEF1TEQ4NWZkZk83ejh3bS1tdkN2c0NwYXpvQl9hWngwMlE0MkN5ZW1KWWFIX2owUkhnWUJvREZhcy15U3FuZERtbGs0eGJLYzVJemlwZ25kb0U?oc=5",
-      "source": "en.gamegpu.com",
-      "published": "2026-12-23",
+      "title": "2026 Gaming Recap: GTA 6 PC Rumors, BioWare Closure, Xbox Restructuring and Sony Disc Reports",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLVN5X0hYZS04WE1rbFh4ZmEweTR5VzFVOXpjTEtrbWZwMG40bUU1WE01d05mWG0wMkRfc2tKSGNuOVd6R1pJYklfczByTE9KX0hkNWZpZnE5OUpyTUYxbEZxa0hRanM1d2ZCZmhzOTAyVnNqaE1vMXZDN29LcFlpV0NfRW5tZ0F0bUVsYlhKU3VydDVPVlJQUFR3WEFPWmdoVzlTaXVpeWFDWXZkTEVNd0FqUGpHenNzRi1aT0t4Z3pnb3NISlhB?oc=5",
+      "source": "windowsforum.com",
+      "published": "2026-12-24",
       "rumor": true
     }
   ],
-  "checked_at": "2026-12-24T14:00:14+00:00",
-  "changed_at": "2026-12-23T13:57:32+00:00",
+  "checked_at": "2026-12-25T13:58:04+00:00",
+  "changed_at": "2026-12-25T13:58:04+00:00",
   "steam": "no page",
-  "articles_scanned": 1304,
-  "articles_about_gta6": 411,
+  "articles_scanned": 1291,
+  "articles_about_gta6": 418,
   "feeds_ok": 15,
   "feeds_total": 15
 }
