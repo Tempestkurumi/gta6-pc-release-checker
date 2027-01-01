@@ -1,39 +1,46 @@
 {
   "status": "date_rumored",
-  "headline": "PC release: 2027 (rumored)",
+  "headline": "PC release: Q1 2027 (rumored)",
   "detail": "Rumored only. Not confirmed by Rockstar or several trusted sites.",
   "date": null,
-  "date_text": "2027",
-  "date_kind": "year",
+  "date_text": "Q1 2027",
+  "date_kind": "quarter",
   "confidence": "rumored",
   "sources": [
     {
-      "title": "The GTA 6 PC Release Date Is Still a Mystery, but Evidence Suggests a 2027 Launch",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYnllNVU0Rlg5WmM1eFJKeWVoaHMyVDUwbnpCcWVTY19wZjU2bUNaVWpQU0FPeHdhYzk4d0IxNDQxSTZIWGRaTFlyTHkwZ3AtZ204RGR2RnZfZGJnbW93?oc=5",
-      "source": "ign.com",
-      "published": "2026-12-04",
+      "title": "GTA 6 Reportedly Coming to PC in Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb05QOWh4SngxbF96VDNfbWt0dDhDVGllWHZwYmNiZHQyUEdrbnd0UUVBcnI3emx4ajBtcHItVlBhM2ZsN0dfSjZCeGFnTTVsRHptY1VBaXFOUEJsZUtLLUs4WXh1Q3JCS2Q2R1JVaDNtdThwQ3pNSGs2RF9lb3kyStIBhgFBVV95cUxQRWdDR19GS2MyOEdDclBmWGNZVTN0QWtlay1fWm1DeWZBbmM2YjlsdnhvOEdicktmd1Z6eWlTVG8yTmI1U0w5dW5NM0N0UDFMd1VRTThUei1Wd0xxbTRMcVA1d2N6MUJVMWN1Nkw1cEQ3N19EcUZmNlh1TTdTc01GVnQxOXFLQQ?oc=5",
+      "source": "techpowerup.com",
+      "published": "2026-10-13",
       "rumor": true
     },
     {
-      "title": "2027 PC Game Release Calendar: Fable Requirements, February Steam Next Fest Cancellation and GTA VI Status",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFZHZnJuSzRDR1NVazBzTUdrczR3WE5wTTFYNmxud1NtTHRrSHQwNGRoOFU1VmJYMDNvV2FjNVJZRlNxd2RkNGs0cUxybm9vQWNuZk9sVmI4R2ZudW54dEF0ZnlBbE1uSjJIN1hTamRSQXFOMWZRZnZMQmU0S200Tk1QVUxId2lMQXpnVjNOb0FxZ3B1YkJhVlZLZnZZX3lLb24yT0Z5WlZad2VlZURBU3RVTjE0cjNzbzhjMUd6UHA5NDFXY3VuWEVhMFZTbnZyak9YaW84SG40Zw?oc=5",
-      "source": "windowsforum.com",
-      "published": "2026-12-30",
-      "rumor": false
+      "title": "GTA 6's PC Release Is Reportedly Q1 2027 - IGN Daily FIx",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG9Zejd5b0FvS1d1dGEzcjhPc1FYeGRaVndSbjRNcDdwUGlDOWprT1JDZzZ4SHJfcGgwVXJxV2Y0bk5mMnBwQ1FDRkk2RkpBTlhmbFoydjdCbkV0aWxVNTdUNFkyckF3bzJnb3FRU1JnVHBsVk5mSkFWakRKZ01hUjR0N1BISTEwYXg3NWFoYWlUUkoyODhlQk56TmxZQkJORk9NaWN3?oc=5",
+      "source": "nordic.ign.com",
+      "published": "2026-10-13",
+      "rumor": true
     },
     {
-      "title": "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjN3MlZ1Mkx6R3VoRWlCb0Zma2c1N2RHYnRiTkFVc3l1eHFMN0JhUUpDQWh2WkFobkVfUlVMY2c4OW15NHVNQUpJd3RvQUNOREt4bUNTd3VhOGlaelpQMVRMV2paZ3U5QUZrZHBBUWRpWld2UlIwWU1MT3ljcEF1TEQ4NWZkZk83ejh3bS1tdkN2c0NwYXpvQl9hWngwMlE0MkN5ZW1KWWFIX2owUkhnWUJvREZhcy15U3FuZERtbGs0eGJLYzVJemlwZ25kb0U?oc=5",
-      "source": "en.gamegpu.com",
-      "published": "2026-12-23",
+      "title": "DualSense PC marketing rumored to launch with GTA 6 port release in Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEMyaEtlQXI3QUNIc01pZW1tU2JpTVEyZWZGWEFnZUIzRjBYTUtTdVdVTEtnM0dfS3E3Wl9HaGxHd3l1dFhzV3lPZWRla2xfdWtCRHZDQXV3MnRVMlY5dnVWZWNMZGdmUXIwMlpZaGlvWUFHeGpDVFhrNFpQWU02eFRVZGszZU11Y183bEdDX244blNwYlpkbW5FTE5ZNlJSRTA2OWRJSElNdWhEZDRwQVljUEZxajRWemJ4dw?oc=5",
+      "source": "notebookcheck.net",
+      "published": "2026-12-18",
+      "rumor": true
+    },
+    {
+      "title": "GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOR0xQN25rRGNfc01ZREJSMXZtODE0TVpYS1poM21Sa0EyVzBXSzVEZmw1LS1wZUxKcUp0M2E5a0xJcEs1SHkyZkF0dU44Y2Q1R0FFYmNUYXIyVEhNREhEWkduWjBRdTJmN2xwQVRVTGpUZ2VydVkzcE9wNUlxaEg0MGtUeHRyMExZUTdMbF9mRHZxX29jbHdNbkhkelA1YkZDMXNXb2l2SGxpQ0xxQl9uSmpNZHp0cG55eUxXQU5zN29MTHM1WFlXMkJHOHBhNGROWHVCVUsyNVlHejUxaFJucGZZR1E4YnpoSV9UVUpKdGFvb2oyNVNiMTZXcjJrVkpDQktYS0dHc0xhUDk4VFRzbmN0aHpVWU5jY3hLcGt5di1jcVNlTm5LSHBFLVJNY2RNVkZZRmltZ2RMb19oRk9kdEdWNUhGaXl1MW5XQXJMd0d3SWczejhhODhmelRkalNfaWfSAZcCQVVfeXFMUGxXbEQtbjNNX0ppUkZNcGZFcnlOZlVYVEc0eGhIZnRmUzJKZTR4RUo0SDUzZG5OOGlsT0VLQ3U1enlfZGc3SXc3czZoWTllUlFSUUgyRzJsTXdDbk8tUV9nbnVGWTJUY0dYb3pULXZISWh5Y2t1S2loTjB0dmFPU0dPaUM2LXlPNHBnM2tTazViTlJuRGdGbTFXdlpVbzJKb2ZEeU5yR1dha3NWWVphX3VubjRJZHBnYXNBZDFNMGhsNThxSEx0Y0RhMUtBaUJjdEhuMXVkSzNlSGxuSU83dXljcUJjSGtjcGtNNWY4MENrY3FTUFEzWVhCS2N6dDU0b1pMQkZvQTdWRGFOY21YVnlwc3ZOdUF3?oc=5",
+      "source": "timesofindia.indiatimes.com",
+      "published": "2027-01-01",
       "rumor": true
     }
   ],
-  "checked_at": "2026-12-31T14:40:24+00:00",
-  "changed_at": "2026-12-27T13:29:50+00:00",
+  "checked_at": "2027-01-01T15:04:38+00:00",
+  "changed_at": "2027-01-01T15:04:38+00:00",
   "steam": "no page",
-  "articles_scanned": 1286,
-  "articles_about_gta6": 478,
+  "articles_scanned": 1291,
+  "articles_about_gta6": 483,
   "feeds_ok": 15,
   "feeds_total": 15
 }
